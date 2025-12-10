@@ -1,0 +1,29 @@
+[
+  {
+    "id_proveedor": 1,
+    "nombre_proveedor": "Tech Supplies SRL",
+    "contacto": "Ana Gómez",
+    "telefono": "8094445566",
+    "correo": "contacto@techsupplies.com",
+    "direccion": "Av. 27 de Febrero #45",
+    "id_ciudad": 1
+  },
+  {
+    "id_proveedor": 2,
+    "nombre_proveedor": "ElectroTodo",
+    "contacto": "Luis Martínez",
+    "telefono": "8093332211",
+    "correo": "ventas@electrotodo.com",
+    "direccion": "C/ Restauración #10",
+    "id_ciudad": 2
+  },
+  {
+    "id_proveedor": 3,
+    "nombre_proveedor": "Samsung",
+    "contacto": "Jose Perez",
+    "telefono": "555-1234",
+    "correo": "SamsungOficial@gmail.com",
+    "direccion": "Calle Falsa 123",
+    "id_ciudad": 1
+  }
+]

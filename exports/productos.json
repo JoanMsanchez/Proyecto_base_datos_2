@@ -1,0 +1,50 @@
+[
+  {
+    "id_producto": 1,
+    "nombre_producto": "Laptop HP ProBook 450",
+    "precio_unitario": "45000",
+    "stock": 20,
+    "id_proveedor": 1,
+    "id_categoria": 1
+  },
+  {
+    "id_producto": 2,
+    "nombre_producto": "iPhone 13",
+    "precio_unitario": "65000",
+    "stock": 15,
+    "id_proveedor": 2,
+    "id_categoria": 2
+  },
+  {
+    "id_producto": 3,
+    "nombre_producto": "Mouse Logitech M185",
+    "precio_unitario": "800",
+    "stock": 50,
+    "id_proveedor": 1,
+    "id_categoria": 3
+  },
+  {
+    "id_producto": 4,
+    "nombre_producto": "Laptop Dell",
+    "precio_unitario": "45000",
+    "stock": 5,
+    "id_proveedor": 1,
+    "id_categoria": 1
+  },
+  {
+    "id_producto": 5,
+    "nombre_producto": "Mouse Logitech",
+    "precio_unitario": "800",
+    "stock": 50,
+    "id_proveedor": 2,
+    "id_categoria": 3
+  },
+  {
+    "id_producto": 6,
+    "nombre_producto": "Teclado Redragon",
+    "precio_unitario": "1500",
+    "stock": 40,
+    "id_proveedor": 2,
+    "id_categoria": 3
+  }
+]

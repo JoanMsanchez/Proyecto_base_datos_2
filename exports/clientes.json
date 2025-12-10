@@ -1,0 +1,74 @@
+[
+  {
+    "id_cliente": 1,
+    "nombre_cliente": "Nuevo nombre",
+    "correo": "juan@example.com",
+    "telefono": "8095550001",
+    "direccion": "Av. Independencia 123",
+    "id_ciudad": 1
+  },
+  {
+    "id_cliente": 2,
+    "nombre_cliente": "María López",
+    "correo": "maria@example.com",
+    "telefono": "8095550002",
+    "direccion": "C/Luperón 45",
+    "id_ciudad": 2
+  },
+  {
+    "id_cliente": 3,
+    "nombre_cliente": "Carlos Jiménez",
+    "correo": "carlos@example.com",
+    "telefono": "8095550003",
+    "direccion": "C/ Duarte 78",
+    "id_ciudad": 3
+  },
+  {
+    "id_cliente": 4,
+    "nombre_cliente": "Luis Fernández",
+    "correo": "luis@example.com",
+    "telefono": "8095558812",
+    "direccion": "Calle 12 #34",
+    "id_ciudad": 1
+  },
+  {
+    "id_cliente": 6,
+    "nombre_cliente": "Pedro Pérez",
+    "correo": "pedro@example.com",
+    "telefono": "8091111111",
+    "direccion": "Calle 1 #10",
+    "id_ciudad": 1
+  },
+  {
+    "id_cliente": 8,
+    "nombre_cliente": "José Ramírez",
+    "correo": "jose@example.com",
+    "telefono": "8093333333",
+    "direccion": "Calle Central #22",
+    "id_ciudad": 1
+  },
+  {
+    "id_cliente": 10,
+    "nombre_cliente": "María Santos",
+    "correo": "maria22@example.com",
+    "telefono": "8092222222",
+    "direccion": "Av Libertad #50",
+    "id_ciudad": 2
+  },
+  {
+    "id_cliente": 13,
+    "nombre_cliente": "Kendry Rivera",
+    "correo": "Kendry02@gmail.com",
+    "telefono": "8495771123",
+    "direccion": "Barrio la paja, Batey",
+    "id_ciudad": 1
+  },
+  {
+    "id_cliente": 17,
+    "nombre_cliente": "Cameron Ninel",
+    "correo": "Cameron@gmail.com",
+    "telefono": "8097864536",
+    "direccion": "Sabana grande, la canela",
+    "id_ciudad": 1
+  }
+]

@@ -1,0 +1,4 @@
+nombre_cliente,correo,telefono,direccion,id_ciudad
+Pedro Pérez,pedro@example.com,8091111111,"Calle 1 #10",1
+María Santos,maria22@example.com,8092222222,"Av Libertad #50",2
+José Ramírez,jose@example.com,8093333333,"Calle Central #22",1

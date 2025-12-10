@@ -1,0 +1,23 @@
+[
+  {
+    "id_detalle": 1,
+    "id_venta": 1,
+    "id_producto": 1,
+    "cantidad": 1,
+    "precio_unitario": "45000"
+  },
+  {
+    "id_detalle": 2,
+    "id_venta": 1,
+    "id_producto": 3,
+    "cantidad": 2,
+    "precio_unitario": "800"
+  },
+  {
+    "id_detalle": 3,
+    "id_venta": 2,
+    "id_producto": 2,
+    "cantidad": 1,
+    "precio_unitario": "65000"
+  }
+]

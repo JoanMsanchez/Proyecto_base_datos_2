@@ -1,0 +1,18 @@
+[
+  {
+    "id_ciudad": 3,
+    "nombre_ciudad": "La Vega"
+  },
+  {
+    "id_ciudad": 4,
+    "nombre_ciudad": "San Cristóbal"
+  },
+  {
+    "id_ciudad": 2,
+    "nombre_ciudad": "Santiago"
+  },
+  {
+    "id_ciudad": 1,
+    "nombre_ciudad": "Santo Domingo"
+  }
+]

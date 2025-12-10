@@ -1,0 +1,14 @@
+[
+  {
+    "id_metodo": 2,
+    "nombre_metodo": "Efectivo"
+  },
+  {
+    "id_metodo": 1,
+    "nombre_metodo": "Tarjeta"
+  },
+  {
+    "id_metodo": 3,
+    "nombre_metodo": "Transferencia"
+  }
+]

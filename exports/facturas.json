@@ -1,0 +1,18 @@
+[
+  {
+    "id_factura": 1,
+    "id_venta": 1,
+    "numero_factura": "F000001",
+    "total_factura": "46600",
+    "fecha_factura": "2025-12-06T22:58:11.000Z",
+    "estado_factura": "Pagada"
+  },
+  {
+    "id_factura": 2,
+    "id_venta": 2,
+    "numero_factura": "F000002",
+    "total_factura": "65000",
+    "fecha_factura": "2025-12-06T22:58:11.000Z",
+    "estado_factura": "Pendiente"
+  }
+]

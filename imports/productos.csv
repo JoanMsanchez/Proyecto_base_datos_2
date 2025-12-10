@@ -1,0 +1,4 @@
+nombre_producto,precio_unitario,stock,id_proveedor,id_categoria
+Laptop Dell,45000,5,1,1
+Mouse Logitech,800,50,2,3
+Teclado Redragon,1500,40,2,3

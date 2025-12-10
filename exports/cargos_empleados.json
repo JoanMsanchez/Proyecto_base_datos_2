@@ -1,0 +1,20 @@
+[
+  {
+    "id_cargo": 1,
+    "nombre_cargo": "Vendedor",
+    "descripcion": "Encargado de ventas",
+    "estado_cargo": "Activo"
+  },
+  {
+    "id_cargo": 2,
+    "nombre_cargo": "Cajero",
+    "descripcion": "Procesa los pagos",
+    "estado_cargo": "Activo"
+  },
+  {
+    "id_cargo": 3,
+    "nombre_cargo": "Gerente",
+    "descripcion": "Administra el local",
+    "estado_cargo": "Activo"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id_pago": 1,
+    "id_factura": 1,
+    "id_metodo": 1,
+    "monto": "46600",
+    "fecha_pago": "2025-12-06T22:58:11.000Z"
+  },
+  {
+    "id_pago": 2,
+    "id_factura": 2,
+    "id_metodo": 3,
+    "monto": "30000",
+    "fecha_pago": "2025-12-06T22:58:11.000Z"
+  }
+]

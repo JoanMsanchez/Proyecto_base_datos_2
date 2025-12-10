@@ -1,0 +1,4 @@
+nombre_empleado,id_cargo,salario,fecha_ingreso,correo,telefono,estado_empleado
+Juan Torres,1,35000,2022-05-10,juan@example.com,8094444444,Activo
+Ana Gómez,2,45000,2021-11-03,ana@example.com,8095555555,Activo
+Luis Medina,3,55000,2020-09-15,luis@example.com,8096666666,Inactivo
