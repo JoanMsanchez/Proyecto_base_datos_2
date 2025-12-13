@@ -1,0 +1,12 @@
+[
+  {
+    "nombre_cliente": "María López",
+    "compras_realizadas": 1,
+    "total_gastado": "65000"
+  },
+  {
+    "nombre_cliente": "Nuevo nombre",
+    "compras_realizadas": 2,
+    "total_gastado": "46600"
+  }
+]

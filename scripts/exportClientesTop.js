@@ -1,6 +1,6 @@
 import fs from "fs";
 import { clientesTop } from "../reports/clientesTop.js";
-import { exportToExcel } from "../exportReportsQueries/exportToExcel.js";
+import { exportToExcel } from "../scripts/exportToExcel.js";
 
 export async function exportClientesTop() {
     let data = await clientesTop();

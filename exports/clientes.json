@@ -70,5 +70,13 @@
     "telefono": "8097864536",
     "direccion": "Sabana grande, la canela",
     "id_ciudad": 1
+  },
+  {
+    "id_cliente": 18,
+    "nombre_cliente": "Joselito Pérez",
+    "correo": "joselito09@example.com",
+    "telefono": "8095634526",
+    "direccion": "Calle Falsa 123, Santo Domingo",
+    "id_ciudad": 2
   }
 ]
