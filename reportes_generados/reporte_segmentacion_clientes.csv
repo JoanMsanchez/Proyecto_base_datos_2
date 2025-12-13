@@ -1,0 +1,8 @@
+﻿Cliente,Compras Realizadas,Monto Real,Monto Esperado,Diferencia,Categoría
+Carlos Jiménez,4,137300,82222.5,55077.5,VIP
+María López,4,112400,82222.5,30177.5,VIP
+Nuevo nombre,4,92400,82222.5,10177.5,Normal
+Pedro Pérez,3,47400,53870,-6470,Normal
+María Santos,3,47300,53870,-6570,Normal
+José Ramírez,2,2400,25517.5,-23117.5,Upselling
+Luis Fernández,5,51300,110575,-59275,Upselling
